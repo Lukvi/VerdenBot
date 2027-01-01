@@ -1,0 +1,49 @@
+{
+    "610972571411808268": {
+        "Guarda da Cidade": {
+            "historico": [
+                "Jogador: fala cuzudo",
+                "Guarda da Cidade: — O que é que você está dizendo agora? Pode ser mais claro, por favor. *Eu não sei o que é \"cuzudo\", mas é provavelmente algo ruim.*",
+                "Jogador: A cidade tá um caos, tudo fudido, tem gente tacando fogo em tudo. Um cidadão nagdaariano chega em vc e dá uma espadada em sua direção.",
+                "Guarda da Cidade: O cidadão nagdaariano se aproxima de mim, espada em punho, e me dá uma espadada em direção. Sua expressão é de fúria cega, como se estivesse possuído pela raiva.\n\n— O que você está fazendo? Isso é insanidade! Vai para o lado, senão eu te detenho!\n\nEu puxo minha espada, pronta para defender-me contra o agressor. Meu olhar é firme, sem piscar, enquanto eu observo o homem que tenta me atacar.",
+                "Jogador: O homem dá um mortal lateral estrelinha no chão que na vdd era o teto, se joga em cima de vc e te dá um mata-leão.",
+                "Guarda da Cidade: O homem desaba em cima de mim, causando um tremor no chão. Seu corpo encontra o meu, e o impacto é forte. Eu mantenho a postura, firme e imóvel, enquanto o homem tenta me atacar com um mata-leão.\n\n— O que você está fazendo? Vou te deter e te levantar por isso. Seja homem ou mulher, não tem permissão para causar esse tipo de caos na cidade.\n\nEu estou pronto para agir, prancha na mão, pronto para defender-me de qualquer ataque."
+            ],
+            "humor": 0
+        },
+        "VerdenBot": {
+            "historico": [
+                "Jogador: teste 1 2 3",
+                "VerdenBot: O aposento está silencioso, apenas iluminado pela luz difusa que filtra pelas janelas. Você parece estar aqui para testar a rede, mas não viemos a um entendimento ainda.\n\n— Olha, não estou aqui para brincar, mas se você está procurando por algo, talvez possamos conversar. Eu tenho uma grande área para farmar aura, é um lugar perfeito para encontrar esses cristais, e com certeza você pode encontrar algo que lhe interessa."
+            ],
+            "humor": 0
+        },
+        "Taverneiro Rurik": {
+            "historico": [
+                "Jogador: Vanessa Tava numa taverna enchendo a cara como sempre",
+                "Taverneiro Rurik: Uma figura conhecida entre as sombras da taverna. Vanessa Tava, a dona de todos os segredos e amantes de todos os drinques. Ela sorriu para mim, o Taverneiro Rurik, enquanto se inclinava para a barra, sua voz embalando o clima da noite.\n\n\"Rurik, meu velho amigo!\", ela gritou, seu hálito carregado de vinho e frutas. \"Prepare mais um para mim, por favor. E não olhe para o meu dinheiro, eu vou pagar!\"\n\nEla sorriu novamente, seus olhos brilhando de humor, mas eu não caí na armadilha. Eu sabia que havia mais por trás daquela risada, mais por trás daquela figura conhecida. Eu observei-a atentamente, meu olhar analisando cada movimento, cada gesto.\n\n\"O que é que você está fazendo aqui, Vanessa?\", eu perguntei, minha voz amigável, mas meu olhar penetrante. \"Você não está procurando por alguém, espero?\"\n\nEla riu novamente, estevez-se na barra, mas seus olhos fugiram para os lados, para os outros clientes, e eu sabia que ela estava me testando. Ela sabia que eu era um observador, um ou"
+            ],
+            "humor": 0
+        },
+        "Taverneiro": {
+            "historico": [
+                "Jogador: Vanessa Chilgster APP  — 18:28 — Me vê um vinho aí então querido.",
+                "Taverneiro: E aí, Vanessa, você está pedindo vinho. Quanto vai me dar?",
+                "Jogador: Vanessa Chilgster APP  — 18:29 — cê tá ligado que eu to com o liam né? põe na conta dele.",
+                "Taverneiro: O taverneiro sorri e pega um copo, limpando-o com um lenço.\n— E aí, Vanessa, tá querendo que eu ponha isso na conta do Liam?",
+                "Jogador: Vanessa Chilgster APP  — 18:30 — É oq acabei de falar",
+                "Taverneiro: O taverneiro seca um copo enquanto te observa.\n— E aí, Vanessa, ainda tá esperando para pagar?"
+            ],
+            "humor": 0
+        }
+    },
+    "1": {
+        "Mercador Sombrio": {
+            "historico": [
+                "Jogador: — Tem algo barato aí?",
+                "Mercador Sombrio: ..."
+            ],
+            "humor": 0
+        }
+    }
+}
